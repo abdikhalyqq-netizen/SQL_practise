@@ -1,17 +1,50 @@
-# stepic_sql_sqlite_sqflite
+# Flutter SQLite – Student Management App
 
-A new Flutter project.
+This project demonstrates how to use a local SQLite database in Flutter with the `sqflite` package.
 
-## Getting Started
+The application allows users to manage student records through a simple interface.
 
-This project is a starting point for a Flutter application.
+## Features
 
-A few resources to get you started if this is your first Flutter project:
+- **INSERT:** Add new students to the database.
+- **SELECT:** Display all students in a DataTable.
+- **UPDATE:** Edit existing student names.
+- **DELETE:** Remove students from the database.
+- **CLEAR:** Clear the input field.
+- **LOADING:** Display a loading indicator while retrieving data.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Technologies Used
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Flutter
+- Dart
+- SQLite
+- sqflite
+- path package
+
+## Database Structure
+
+Table: `students`
+
+| Column | Type | Description |
+|---|---|---|
+| id | INTEGER | Primary key, auto-increment |
+| name | TEXT | Student name |
+
+Database file: `students_practice_v2.db`
+
+## What I Learned
+
+- How to create and open an SQLite database.
+- How to create database tables.
+- How to perform CRUD operations.
+- How to use SQL queries in Flutter.
+- How to update the UI after database changes.
+- How to use `Future` and `async/await`.
+- How to work with `TextEditingController` and `DataTable`.
+
+## Learning Source
+
+- Stepik – Flutter Course
+- Practical exercises and additional practice with ChatGPT.
+
+**Project Status:** Completed.
